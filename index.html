@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brewstrate - Premium Craft Beer & Cider</title>
+    <meta name="description" content="Explore live draft beers, seasonal ciders, and local craft brews at the Brewstrat dashboard. Check ABV, origin state, and keg availability instantly.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Brewstrat</h1>
+        
+        <form action="#" id="searchForm" novalidate>
+            <div class="input-wrapper">
+                <label for="searchInput" class="search-label">Search Beer Name, ABV, State, or Style</label>
+                <input type="text" id="searchInput" placeholder="Search by name, ABV %, state, or style..." required autocomplete="off" aria-describedby="errorFeedback" >
+                <span class="error-text" id="errorFeedback" aria-live="assertive"></span>
+            </div>
+            
+            <button type="submit" class="search-btn" id="searchbtn" aria-label="Search current taplist database">
+                <span class="search-text">Search</span>
+                <span class="spinner" id="btnSpinner" role="status" aria-hidden="true"></span>
+            </button>
+        </form>
+
+        <div class="result" id="resultDisplay" aria-live="polite">
+            <div class="tap-card-placeholder">
+                <span class="line-block">No beers found matching that name,</span>
+                <span class="line-block">ABV,</span>
+                <span class="line-block">state,</span>
+                <span class="line-block">style,</span>
+                <span class="line-block">or availability status.</span>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
