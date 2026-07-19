@@ -2,6 +2,7 @@
 
 An ultra-modern, cyberpunk-inspired responsive taplist dashboard built to monitor premium craft beers, seasonal ciders, and local brewery distribution metrics.
 
+Live URL https://brewstrat.vercel.app/
 ---
 
 ## ✨ Features
